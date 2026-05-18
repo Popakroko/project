@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь - GameData</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">GameData Pro</div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="characters.html">Персонажи</a>
+            <a href="mechanics.html">Механики</a>
+            <a href="feedback.html" class="active">Обратная связь</a>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">🌓 Тема</button>
+    </header>
+
+    <main class="container">
+        <div class="form-card">
+            <h2>Связаться с редакцией гайдов</h2>
+            <p>Нашли неточность в формулах или хотите предложить свой билд? Заполните форму.</p>
+            
+            <!-- Простая JS логика: Валидация формы -->
+            <form id="feedback-form" novalidate>
+                <div class="form-group">
+                    <label for="username">Игровой никнейм:</label>
+                    <input type="text" id="username" class="form-input" required>
+                    <span class="error-msg" id="name-error">Никнейм должен быть не короче 3 символов</span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Электронная почта:</label>
+                    <input type="email" id="email" class="form-input" required>
+                    <span class="error-msg" id="email-error">Введите корректный email адрес</span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Текст сообщения:</label>
+                    <textarea id="message" class="form-input" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить данные</button>
+            </form>
+            <div id="form-success" class="success-box">Ваше сообщение успешно отправлено аналитикам!</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GameData Pro.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

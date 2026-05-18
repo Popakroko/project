@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Персонажи - GameData</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">GameData Pro</div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="characters.html" class="active">Персонажи</a>
+            <a href="mechanics.html">Механики</a>
+            <a href="feedback.html">Обратная связь</a>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">🌓 Тема</button>
+    </header>
+
+    <main class="container">
+        <h2>База данных персонажей</h2>
+        
+        <!-- Интерактивный фильтр -->
+        <div class="filter-section">
+            <label for="role-filter">Фильтр по роли:</label>
+            <select id="role-filter" class="select-input">
+                <option value="all">Все роли</option>
+                <option value="dps">Урон (DPS)</option>
+                <option value="tank">Танк (Tank)</option>
+                <option value="support">Поддержка (Support)</option>
+            </select>
+        </div>
+
+        <div class="char-grid" id="characters-container">
+            <div class="char-card" data-role="dps">
+                <div class="char-avatar">⚔️</div>
+                <h3>Алерон</h3>
+                <p class="badge dps">Урон (DPS)</p>
+                <p>Мастер ближнего боя, наносящий сокрушительные критические удары огнем.</p>
+            </div>
+            <div class="char-card" data-role="tank">
+                <div class="char-avatar">🛡️</div>
+                <h3>Брэндон</h3>
+                <p class="badge tank">Танк (Tank)</p>
+                <p>Несокрушимый защитник авангарда. Сдерживает натиск толпы врагов.</p>
+            </div>
+            <div class="char-card" data-role="support">
+                <div class="char-avatar">✨</div>
+                <h3>Лира</h3>
+                <p class="badge support">Поддержка (Support)</p>
+                <p>Исцеляет союзников и накладывает мощные усиливающие ауры скорости.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GameData Pro.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

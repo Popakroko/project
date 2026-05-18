@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Механики игры - GameData</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">GameData Pro</div>
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="characters.html">Персонажи</a>
+            <a href="mechanics.html" class="active">Механики</a>
+            <a href="feedback.html">Обратная связь</a>
+        </nav>
+        <button id="theme-toggle" class="btn-theme">🌓 Тема</button>
+    </header>
+
+    <main class="container">
+        <h2>Игровые механики и формулы</h2>
+        
+        <section class="mechanic-info">
+            <h3>Формула расчета критического урона</h3>
+            <p>Итоговый урон рассчитывается по следующему принципу: </p>
+            <code>Итоговый Урон = Базовый Урон * (1 + (Крит. Шанс * Крит. Урон))</code>
+        </section>
+
+        <!-- Простая JS логика: Интерактивный калькулятор -->
+        <section class="calculator-section">
+            <h3>Калькулятор среднего урона</h3>
+            <div class="form-group">
+                <label>Базовый урон:</label>
+                <input type="number" id="base-dmg" value="1000" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>Крит. Шанс (%):</label>
+                <input type="number" id="crit-chance" value="50" class="form-input">
+            </div>
+            <div class="form-group">
+                <label>Крит. Урон (%):</label>
+                <input type="number" id="crit-dmg" value="150" class="form-input">
+            </div>
+            <button id="calc-btn" class="btn">Рассчитать урон</button>
+            
+            <div class="result-box">
+                Предугадываемый средний урон: <strong id="calc-result">1750</strong>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 GameData Pro.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
